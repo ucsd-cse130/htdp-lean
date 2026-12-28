@@ -2,6 +2,8 @@
 
 A zero-dependency Lean 4 port of Racket's [`2htdp/image`](https://docs.racket-lang.org/teachpack/2htdpimage.html) (and Haskell's [`htdp-image`](https://hackage.haskell.org/package/htdp-image)) functional image library, exporting clean standalone SVGs.
 
+Made with `agy` + `neon`.
+
 Designed for teaching functional programming (recursion, algebraic data types, and higher-order functions) in Lean 4 without heavy native or JavaScript dependencies.
 
 ## Showcase
