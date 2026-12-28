@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="581.49" height="109.94" viewBox="0 0 581.49 109.94">
+  <rect width="581.49" height="109.94" fill="rgb(255,255,255)"/>
+  <rect x="290.24" y="93.94" width="1" height="16" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <rect x="565.49" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="542.99,16 565.49,54.97 542.99,93.94 520.49,54.97" fill="rgb(0,0,255)" stroke="none"/>
+  <rect x="504.49" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="474.72,25.21 480.89,40.09 495.77,33.92 489.61,48.81 504.49,54.97 489.61,61.14 495.77,76.02 480.89,69.85 474.72,84.74 468.56,69.85 453.68,76.02 459.84,61.14 444.96,54.97 459.84,48.81 453.68,33.92 468.56,40.09" fill="rgb(220,20,60)" stroke="none"/>
+  <rect x="428.96" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="396.46,24.06 404.13,47.67 428.96,47.67 408.87,62.27 416.54,85.88 396.46,71.29 376.37,85.88 384.04,62.27 363.96,47.67 388.79,47.67" fill="rgb(255,215,0)" stroke="none"/>
+  <rect x="347.96" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="328.96,87.88 290.96,87.88 271.96,54.97 290.96,22.06 328.96,22.06 347.96,54.97" fill="rgb(255,165,0)" stroke="none"/>
+  <rect x="255.96" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="242.98,87.29 200.98,87.29 188,47.34 221.98,22.66 255.96,47.34" fill="rgb(128,0,128)" stroke="none"/>
+  <rect x="172" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <polygon points="137,24.66 102,85.28 172,85.28" fill="rgb(0,128,128)" stroke="none"/>
+  <rect x="86" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <circle cx="51" cy="54.97" r="35" fill="rgb(255,127,80)" stroke="none"/>
+  <rect x="0" y="54.47" width="16" height="1" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+  <rect x="290.24" y="0" width="1" height="16" fill="rgb(0,0,0)" stroke="none" opacity="0"/>
+</svg>

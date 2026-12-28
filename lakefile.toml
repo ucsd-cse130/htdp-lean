@@ -1,0 +1,12 @@
+name = "htdp"
+defaultTargets = ["Htdp", "HtdpTests"]
+
+[[lean_lib]]
+name = "Htdp"
+
+[[lean_lib]]
+name = "HtdpTests"
+
+[[lean_exe]]
+name = "htdp-examples"
+root = "Examples"

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="200" viewBox="0 0 320 200">
+  <defs>
+    <clipPath id="htdp-clip-0"><rect x="0" y="0" width="320" height="200"/></clipPath>
+    <clipPath id="htdp-clip-1"><rect x="0" y="0" width="320" height="200"/></clipPath>
+    <clipPath id="htdp-clip-2"><rect x="0" y="0" width="320" height="200"/></clipPath>
+    <clipPath id="htdp-clip-3"><rect x="0" y="0" width="320" height="200"/></clipPath>
+  </defs>
+  <rect width="320" height="200" fill="rgb(255,255,255)"/>
+  <g clip-path="url(#htdp-clip-0)">
+  <g clip-path="url(#htdp-clip-1)">
+  <g clip-path="url(#htdp-clip-2)">
+  <g clip-path="url(#htdp-clip-3)">
+  <rect x="0" y="140" width="320" height="60" fill="rgb(60,179,113)" stroke="none"/>
+  <rect x="0" y="0" width="320" height="140" fill="rgb(135,206,235)" stroke="none"/>
+  <rect x="0" y="0" width="320" height="200" fill="none" stroke="rgb(0,0,0)" stroke-width="1"/>
+  <polygon points="265,14.42 271.85,35.49 294,35.49 276.08,48.51 282.92,69.58 265,56.56 247.08,69.58 253.92,48.51 236,35.49 258.15,35.49" fill="rgb(255,255,0)" stroke="none" opacity="0.6"/>
+  <circle cx="265" cy="42" r="22" fill="rgb(255,215,0)" stroke="none"/>
+  </g>
+  <rect x="91" y="122.97" width="68" height="68" fill="rgb(255,248,220)" stroke="none"/>
+  <rect x="115" y="156.97" width="20" height="34" fill="rgb(165,42,42)" stroke="none"/>
+  <polygon points="125,45.03 80,122.97 170,122.97" fill="rgb(220,20,60)" stroke="none"/>
+  </g>
+  <rect x="223" y="157.9" width="14" height="32" fill="rgb(165,42,42)" stroke="none"/>
+  <polygon points="230,107.67 201,157.9 259,157.9" fill="rgb(0,96,0)" stroke="none"/>
+  <polygon points="230,66.1 206,107.67 254,107.67" fill="rgb(0,128,0)" stroke="none"/>
+  </g>
+  <text x="72" y="26" font-size="20" font-family="sans-serif" text-anchor="middle" dominant-baseline="central" fill="rgb(0,0,128)">htdp-lean</text>
+  </g>
+</svg>
